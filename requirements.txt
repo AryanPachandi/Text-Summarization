@@ -1,0 +1,12 @@
+accelerate
+datasets
+evaluate
+ipython
+pandas
+python-box
+PyYAML
+torch
+tqdm
+transformers
+transformers[sentencepiece]
+flask
